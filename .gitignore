@@ -1,0 +1,28 @@
+# Root ignores
+node_modules/
+dist/
+build/
+.DS_Store
+
+# Docker
+**/.env
+.env
+.env.*
+**/.env.*
+
+# VSCode
+.vscode/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+
+# OS junk
+Thumbs.db
